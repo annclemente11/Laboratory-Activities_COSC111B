@@ -9,12 +9,12 @@ void setup()
 void loop()
 {
 
-  for(int pin = 13; pin >= 8; --pin){
+  for(int pin = 12; pin >= 8; --pin){
     digitalWrite(pin, HIGH);
     delay(1000);
   }
 
-  for(int pin = 13; pin >= 8; --pin){
+  for(int pin = 12; pin >= 8; --pin){
     digitalWrite(pin, LOW);
     delay(1000);
   }
